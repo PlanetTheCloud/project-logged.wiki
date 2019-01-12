@@ -13,7 +13,7 @@ And many more.
 # Installation (Quick)
 
 1.  Get the release [here](https://github.com/PlanetGamingGG/myownfreehost-project-logged/archive/1.6r.zip).
-2.  Edit the config file on /sys-auth/app/config.php
+2.  Edit the config file on `/sys-auth/app/config.php`
 3.  Upload the file to your server
 4.  Navigate to [http://your_domain/auth/login.php](http://your_domain/auth/login.php) to test the login.
 
@@ -21,26 +21,26 @@ And many more.
 
 Only use this section if you had an exsisting site or if you wanted to change install location.
 
-First, check if you had an .htacces file on the root folder.  
-If you do, please make sure the RewriteEngine is set to On and add the following line (Preferably at the top, before the router for your site if you had any) :  
+First, check if you had an `.htacces` file on the root folder.  
+If you do, please make sure the `RewriteEngine` is set to `On` and add the following line (Preferably at the top, before the router for your site if you had any) :  
 `RewriteRule ^auth/(.*)?$ /sys-auth/$1 [NC,L]`  
-Thecode above will redirect all request to /auth to the directory sys-auth.  
-Please note that accessing sys-auth directly will cause an error of 403.
+Thecode above will redirect all request to `/auth` to the directory `sys-auth`.  
+Please note that accessing `/sys-auth` directly will cause an error of 403.
 
 To change the install path, change the htaccess code like this :  
 `RewriteRule ^{CUSTOM_PATH}/(.*)?$ /sys-auth/$1 [NC,L]`  
 Change {CUSTOM_PATH} to the path you want to install to.  
 After changing the path, edit the config (/sys-auth/app/config.php) dl_install_path option.  
-Set it to your custom path and remember the front slash (/).
+Set it to your custom path and remember the front slash (`/`).
 
-Edit the config file at /sys-auth/app/config.php.  
+Edit the config file at `/sys-auth/app/config.php`.  
 Once done, upload it yo your server and navigate to where you've installed the script.
 
 ### FAQ :
 
-*   Can I access this from /sys-auth?  
+*   Can I access this from `/sys-auth`?  
     **No.**
 *   Can I change the text on the page?  
-    **Yes, go to /sys-auth/<FILE> and edit it.**
+    **Yes, go to `/sys-auth/<FILE>` and edit it.**
 *   Where can I find the uncompiled JavaScript?  
-    **/sys-auth/app/backup**
+    **`/sys-auth/app/backup`**
