@@ -36,7 +36,7 @@ Set it to your custom path and remember the front slash (`/`).
 Edit the config file at `/sys-auth/app/config.php`.  
 Once done, upload it yo your server and navigate to where you've installed the script.
 
-### FAQ :
+# FAQ :
 
 *   Can I access this from `/sys-auth`?  
     **No.**
@@ -44,3 +44,11 @@ Once done, upload it yo your server and navigate to where you've installed the s
     **Yes, go to `/sys-auth/<FILE>` and edit it.**
 *   Where can I find the uncompiled JavaScript?  
     **`/sys-auth/app/backup`**
+*   Can I remove the backup folder on /sys-auth/app ?  
+    **Yes you can**
+*   Can I change the config file name?  
+    **Nope**
+*   Can I change the variable name?  
+    **Not recommended.. No.**
+*   What happens if I modify the code below the warning?  
+    **In case of any problems, no support will be provided.**
