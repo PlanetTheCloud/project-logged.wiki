@@ -52,3 +52,12 @@ Once done, upload it yo your server and navigate to where you've installed the s
     **Not recommended.. No.**
 *   What happens if I modify the code below the warning?  
     **In case of any problems, no support will be provided.**
+
+# Screenshots : 
+![Login 1](https://image.ibb.co/fpEybU/image.png)
+![Login with error](https://i.ibb.co/g3KjZXs/image.png)
+![Signup 1](https://image.ibb.co/c9u6wU/image.png)
+![Signup with error](https://i.ibb.co/SxKxyH2/image.png)
+![Signup demo valid subdomain](https://i.ibb.co/HKdDdK1/image.png)
+![Signup demo too long subdomain](https://i.ibb.co/tzK4R5Z/image.png)
+![Signup demo invalid subdomain](https://i.ibb.co/3kpBbVm/image.png)
