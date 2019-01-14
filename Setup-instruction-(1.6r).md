@@ -55,8 +55,8 @@ Once done, upload it yo your server and navigate to where you've installed the s
 
 # What files does what?
 Note :  
-* indicates a wildcard.  
-ROOT means the directory root where project is installed.
+`*` indicates a wildcard.  
+`ROOT` means the directory root where project is installed.
 
 *   ROOT/signup.php - does the actual signup.  
     You can add hooks/code here to log the signup or do something else
