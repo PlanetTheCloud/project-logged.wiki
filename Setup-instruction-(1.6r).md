@@ -58,14 +58,14 @@ Note :
 `*` indicates a wildcard.  
 `ROOT` means the directory root where project is installed.
 
-*   ROOT/signup.php - does the actual signup.  
+*   `ROOT/signup.php` - does the actual signup.  
     You can add hooks/code here to log the signup or do something else
-*   ROOT/sys-auth/app/config.php - The configuration file, a.k.a. The Core.
-*   ROOT/sys-auth/app/backup/* - Backup of the site content, configs and JS. Just in case.
-*   ROOT/sys-auth/app/*.class.php - A class file. Probably required to run some parts of the system.
-*   ROOT/sys-auth/assets/* - The assets for the site such as JavaScript or CSS.
-*   ROOT/sys-auth/*.php - A page on the system where user can interact with.
-*   ROOT/sys-auth/*.content - A raw and placeholdered long text for pages like Terms or Privacy.
+*   `ROOT/sys-auth/app/config.php` - The configuration file, a.k.a. The Core.
+*   `ROOT/sys-auth/app/backup/*` - Backup of the site content, configs and JS. Just in case.
+*   `ROOT/sys-auth/app/*.class.php` - A class file. Probably required to run some parts of the system.
+*   `ROOT/sys-auth/assets/*` - The assets for the site such as JavaScript or CSS.
+*   `ROOT/sys-auth/*.php` - A page on the system where user can interact with.
+*   `ROOT/sys-auth/*.content` - A raw and placeholdered long text for pages like Terms or Privacy.
 
 # Screenshots : 
 ![Login 1](https://image.ibb.co/fpEybU/image.png)
