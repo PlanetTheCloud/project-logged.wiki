@@ -53,6 +53,20 @@ Once done, upload it yo your server and navigate to where you've installed the s
 *   What happens if I modify the code below the warning?  
     **In case of any problems, no support will be provided.**
 
+# What files does what?
+Note :  
+* indicates a wildcard.  
+ROOT means the directory root where project is installed.
+
+*   ROOT/signup.php - does the actual signup.  
+    You can add hooks/code here to log the signup or do something else
+*   ROOT/sys-auth/app/config.php - The configuration file, a.k.a. The Core.
+*   ROOT/sys-auth/app/backup/* - Backup of the site content, configs and JS. Just in case.
+*   ROOT/sys-auth/app/*.class.php - A class file. Probably required to run some parts of the system.
+*   ROOT/sys-auth/assets/* - The assets for the site such as JavaScript or CSS.
+*   ROOT/sys-auth/*.php - A page on the system where user can interact with.
+*   ROOT/sys-auth/*.content - A raw and placeholdered long text for pages like Terms or Privacy.
+
 # Screenshots : 
 ![Login 1](https://image.ibb.co/fpEybU/image.png)
 ![Login with error](https://i.ibb.co/g3KjZXs/image.png)
