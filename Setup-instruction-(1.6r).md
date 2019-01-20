@@ -12,6 +12,9 @@ A lot actually, including :
 
 And many more.
 
+# Requirements
+*   PHP version >= 7.0
+
 # Installation (Quick)
 
 1.  Get the release [here](https://github.com/PlanetGamingGG/myownfreehost-project-logged/archive/1.6r.zip).
