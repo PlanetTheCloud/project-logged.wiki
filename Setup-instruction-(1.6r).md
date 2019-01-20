@@ -1,5 +1,7 @@
 # Version 1.6r (Release)
 
+# WARNING : ISSUE HAS BEEN FILED WITH FOR THIS VERSION. PLEASE WAIT UNTILL THE ISSUE HAS BEEN RESOLVED OR USE AT YOUR OWN RISK.
+
 What has changed since 1.6b?
 
 A lot actually, including :
