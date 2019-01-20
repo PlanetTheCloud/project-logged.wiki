@@ -1,7 +1,5 @@
 # Version 1.6r (Release)
 
-# WARNING : ISSUE HAS BEEN FILED FOR THIS VERSION. PLEASE WAIT UNTILL THE ISSUE HAS BEEN RESOLVED OR USE AT YOUR OWN RISK.
-
 What has changed since 1.6b?
 
 A lot actually, including :
@@ -14,6 +12,12 @@ And many more.
 
 # Requirements
 *   PHP version >= 7.0
+
+# Notice
+There's an update on how the system behave.  
+Previously, entering a custom cPanel URL on `cpanel_url` key will effect the Login and Signup.  
+The key `cpanel_url` has been renamed to `login_cpanel_url` and will only effect the Login page.  
+The signup target MUST be where the script is installed (Ex. if the script is installed on `test.com`, then signup may only target `order.test.com` or `securesignup.net`. This is due to limitations from the MOFH system itself.).
 
 # Installation (Quick)
 
