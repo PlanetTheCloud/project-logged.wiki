@@ -1,4 +1,4 @@
 Welcome to the PROJECT LOGGED wiki!
 
-Here for instruction? Check the sidebar on the right!  
-Find your version and click on it!
+Here for instruction? Check the `Pages` section.
+Setup Instruction name : `Setup Instruction <version>`
