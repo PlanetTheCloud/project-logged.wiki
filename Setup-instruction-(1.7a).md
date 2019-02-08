@@ -4,6 +4,7 @@ What has changed since (1.6r)?
 
 Quite a lot :
 *   Cool new Login and Signup flow (Close to Google's login flow)
+*   API's
 *   Account selector and Login rememberer
 *   MithrilJS Powered (Front End) and FirePower Powered (Backend)
 *   Admin Panel to see recent signups and logins, analytics, etc. (Password is not logged)
