@@ -61,61 +61,6 @@ Once done, upload it yo your server and navigate to where you've installed the s
     **Not recommended.. No.**
 *   What happens if I modify the code below the warning?  
     **In case of any problems, no support will be provided.**
-*   Example config?
-    	```$config = [
-
-		# Domain-Level Install Path
-		# From the URL path (Not folder path), where is the "app" folder located?
-		# Do not include the "app" directory and trailing slash. Example : "/auth" OR "/path1/path2"
-		'dl_install_path' => '/auth',
-
-		# Enter your company name
-		'company_name' => 'Planet Cloud Hosting',
-		# Set to "true" if your site has a valid SSL certificate. Use "false" otherwise
-		'use_https' => false,
-		# Enter your Logo URL. Relative URL is possible
-		'logo' => 'https://image.ibb.co/hj4W7G/logo.png',
-		# Where to send abuse email?
-		'abuse_email' => 'planet.devnetwork@gmail.com',
-		# Where to send contact email? NOTE : THIS EMAIL MUST BE ACTIVELY MONITORED ACCORDING TO THE PRIVACY POLICY.
-		'contact_email' => 'planet.devnetwork@gmail.com',
-		# Main site URL with protocol
-		'main_site' => 'http://planetcloudhosting.cf',
-
-		# What colors to use for elements like Buttons?
-		'site_theme_color' => 'blue',
-
-		# You can define page titles here
-		'titles' => [
-			'login_page' => 'Login to your account',
-			'signup_page' => 'Register an account',
-			'terms_page' => 'Terms of Service',
-			'privacy_page' => 'Privacy Policy',
-			'creating_account_page' => 'Creating your account, Please wait...'
-		],
-
-		# You can define page message (Shown below logo) here
-		'message' => [
-			'login_page' => 'Login to your account',
-			'signup_page' => 'Register an account',
-			'terms_page' => 'Terms of Service',
-			'privacy_page' => 'Privacy Policy',
-			'creating_account_page' => 'Creating your account...'
-		],
-
-		# You can define text on buttons
-		'buttons' => [
-			'login_button' => 'SIGN IN',
-			'register_button' => 'SIGN UP'
-		],
-
-		# This script assumes the cPanel is located on the same domain where this script is installed.
-		# The cPanel URL must not include the "cpanel" subdomain. Example : "xyz.com"
-	    # IMPORTANT : THIS WILL ONLY APPLY TO THE LOGIN PAGE. 
-	    # SIGNUP MUST BE TO THE SAME DOMAIN WHERE THIS IS INSTALLED (Requirements by MOFH).
-		# Please uncomment the line below to define the cPanel URL
-		'login_cpanel_url' => 'planetcloudhosting.cf',
-	];```
 
 # What files does what?
 Note :  
