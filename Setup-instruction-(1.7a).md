@@ -4,6 +4,7 @@ What has changed since (1.6r)?
 
 Quite a lot :
 *   Cool new Login and Signup flow (Close to Google's login flow)
+*   Account selector and Login rememberer
 *   MithrilJS Powered (Front End) and FirePower Powered (Backend)
 *   Admin Panel to see recent signups and logins, analytics, etc. (Password is not logged)
 *   Fully MVC system
@@ -30,4 +31,10 @@ This is a private version of LOGGED and only can be accessed if you are connecte
 * If you got locked out of the Admin panel, use the "Master Password" generated upon installation to regain access. (2FA needs to be enabled in order to use the Master Password.)
 
 # Screenshots
+![Login page - Account selector](https://cdn.discordapp.com/attachments/512874136864030720/520827696251666432/screencapture-project-logged-pdn-auth-login-chooser-2018-12-08-12_02_57.png)
+![Login page - username](https://i.ibb.co/Z6GMKvf/image.png)
+![Login page - password](https://i.ibb.co/HnxmCR5/image.png)
+![Login page - random username](https://i.ibb.co/93dW5cD/image.png)
+![Login page - invalid username](https://i.ibb.co/PtmYbs8/image.png)
+Admin Dashboard : 
 -- PRIVATE --
