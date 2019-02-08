@@ -28,3 +28,6 @@ This is a private version of LOGGED and only can be accessed if you are connecte
 
 # Notes
 * If you got locked out of the Admin panel, use the "Master Password" generated upon installation to regain access. (2FA needs to be enabled in order to use the Master Password.)
+
+# Screenshots
+-- PRIVATE --
