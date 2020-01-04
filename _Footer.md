@@ -1,3 +1,2 @@
 ### PROJECT LOGGED by PlanetCloud.  
-This project was built with good intention.  
-The people that work on this project will not be responsible for any damages caused.  
+This project was provided AS IS. Anyone who worked on this project WILL NOT be responsible for any damages caused by this project. Use at your own risk.
