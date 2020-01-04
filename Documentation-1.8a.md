@@ -1,11 +1,11 @@
 # Project LOGGED v1.8 Alpha
 
-Version 1.8a of LOGGED reverts the design back to the classic LOGGED style unlike 1.7a with features that are more standalone than 1.7a. More flexibility and cleaner code is also built into this version of LOGGED.
+Version 1.8a of LOGGED reverts the design back to the classic LOGGED style unlike 1.7a with features that are more standalone than 1.7a. More flexibility and cleaner code are also built into this version of LOGGED.  
 
 ## Configuration File
 ### SYS
 - `sandbox_mode`: if set to `true`, accounts are not created during signup.
-- `show_credits`: Show project name and version at the start or end of the page not visible to user.
+- `show_credits`: Show project name and version at the start or end of the page not visible to the user.
 - `force_https`: Redirect to `https://` protocol if accessed from `http://`
 - `color_scheme`: Defines the color for buttons and some UI elements
 - `cpanel_url`: Defines the login cPanel URL
@@ -17,8 +17,15 @@ Version 1.8a of LOGGED reverts the design back to the classic LOGGED style unlik
     - `language_selector`: Show the language selector for the login page.
 
 ### COMPANY
+- `name`: Company Name
+- `logo`: Logo Image URL. Leave this empty if `logo_type` is set to `text`.
+- `logo_type`: Defines the logo type. Possible values: `text`, `image`. If set to `image`, the `logo` parameter must be set.
+- `slogan`: Company Slogan
+- `main_domain`: If the main domain is different than the current domain the system is hosted in, enter it here.
+- `favicon`: Favicon URL.
+- `contact_email`: Shown on the terms page.
 
-# Domain Selection
+## Domain Selection
 This feature allows the user to choose which domain to use for their account.  
 The configuration format is as follows:
 ```
@@ -34,3 +41,7 @@ The configuration format is as follows:
 
 **NOTE**
 - Please ensure that the `identifier` and `key` is correct and working properly.
+
+## Credits
+- [**InfinityFree**](https://infinityfree.net) for the design ideas.
+// Add the person who helped work on this project here
