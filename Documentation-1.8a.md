@@ -1,5 +1,7 @@
 # Project LOGGED v1.8 Alpha
 
+**NOTE: The project has changed a lot. The following documentation is outdated and will be updated soon.**
+
 Version 1.8a of LOGGED reverts the design back to the classic LOGGED style unlike 1.7a with features that are more standalone than 1.7a. More flexibility and cleaner code are also built into this version of LOGGED.  
 
 ## Configuration File
