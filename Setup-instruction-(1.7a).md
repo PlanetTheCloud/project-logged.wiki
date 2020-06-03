@@ -1,5 +1,7 @@
 # Version 1.7a (Alpha)
 
+# NOTE: This version is lost. Corrupted HDD caused the files to become unreadable. Please use other versions instead.
+
 What has changed since (1.6r)?
 
 Quite a lot :
