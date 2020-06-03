@@ -28,3 +28,12 @@ The new configuration file has groups of settings. This will be in bold.
 * **feature**
 	* `remember_username`: bool, enables/disables login page remember username feature.
 	* `language_selector`: bool, enables/disables login page language selector feature.
+**company**
+* `name`: string, your company name.
+* `logo`: string (url), your company logo (image).
+* `logo_type`: string ('text'|'image'), defines the logo type.
+* `slogan`:  string, your company slogan.
+* `main_domain`: string, your main website.
+* `favicon`: string (url), favicon URL.
+* `contact_email`: string (email), where users sends contact email.
+* `report_abuse_email`: string (email), where users report abuse.
