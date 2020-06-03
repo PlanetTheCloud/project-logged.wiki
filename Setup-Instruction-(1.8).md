@@ -28,6 +28,7 @@ The new configuration file has groups of settings. This will be in bold.
 * **feature**
 	* `remember_username`: bool, enables/disables login page remember username feature.
 	* `language_selector`: bool, enables/disables login page language selector feature.
+	
 **company**
 * `name`: string, your company name.
 * `logo`: string (url), your company logo (image).
