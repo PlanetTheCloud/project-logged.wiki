@@ -1,19 +1,19 @@
 # Setup Instruction v1.8
 
-### Requirements
+## Requirements
 * PHP Version 7.2+  
 
-### Important Changes and Notes
+## Important Changes and Notes
 * This version can be installed on any domain with or without a MOFH host.  
 * This version is meant to be independent and can be separated from your reseller account website.  
 * If you chose to enable domain selection, ensure the credentials are set (see below).  
 
-### Installation
+## Installation
 1. Download the project source and extract it to the root directory of the site domain.  
 2. Edit the config file (`sys-auth/app/config.php`). See #configuration.  
 3. If you chose to enable domain selection, see #multisite.
 
-### Configuration
+## Configuration
 The new configuration file has groups of settings. This will be in bold.  
 
 **sys**
@@ -41,7 +41,7 @@ The new configuration file has groups of settings. This will be in bold.
 
 **page**: string, set titles and messages.
 
-### Domain Selection
+## Domain Selection
 Before setting up the domain selection, it would be better to know how LOGGED handles this.  
 
 **How LOGGED handles Domain Selection?**
@@ -51,7 +51,7 @@ LOGGED will basically forward the signup request from one LOGGED installation to
 There are a few different ways to set up your site with domain selection. In this section I will explain 2 systems: **Main and rest MOFH** and **All MOFH**.  
 Main means a main primary website, separated from MyOwnFreeHost reseller account. It has the benefits of cloudflare SSL, with no hit limit (depending on where you host them) and the freedom to choose where to host the site.
 
-##### Main and rest MOFH
+### Main and rest MOFH
 LOGGED must be installed **on all sites**. Assuming you have 3 website: Main, Site A, Site B. Site A and Site B is a MOFH website.  
 Install Project LOGGED on all the sites.  
 Then ensure:
@@ -61,7 +61,7 @@ Then ensure:
 * `accept_request_from_other_logged` is set to false on Main
 * Credentials are configured properly on all sites.
 
-##### All MOFH
+### All MOFH
 LOGGED must be installed **on all sites**
 Assuming you have 3 website: Site A, Site B, and Site C. Where all of them is a MOFH website.
 Install Project LOGGED on all the sites. 
@@ -72,3 +72,5 @@ Then ensure:
 * Credentials are configured properly on all sites.
 
 **Note**: The All MOFH can be a bit tricky.
+
+## Credentials
