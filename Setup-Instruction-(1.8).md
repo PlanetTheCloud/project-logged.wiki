@@ -38,3 +38,37 @@ The new configuration file has groups of settings. This will be in bold.
 * `favicon`: string (url), favicon URL.
 * `contact_email`: string (email), where users sends contact email.
 * `report_abuse_email`: string (email), where users report abuse.
+
+**page**: string, set titles and messages.
+
+### Domain Selection
+Before setting up the domain selection, it would be better to know how LOGGED handles this.  
+
+**How LOGGED handles Domain Selection?**
+LOGGED will basically forward the signup request from one LOGGED installation to the other. But LOGGED the receiving LOGGED won't just accept it and create an account. That would be terrible especially if spammed. So what LOGGED does is that it will only accept request from the site you have allowed. This is configured in the credentials file located in `sys-auth/app`. See #credentials for more information. If the request are valid and allowed, LOGGED will accept the request and creates the account.
+
+**Setting Up the Domain Selection**
+There are a few different ways to set up your site with domain selection. In this section I will explain 2 systems: **Main and rest MOFH** and **All MOFH**.  
+Main means a main primary website, separated from MyOwnFreeHost reseller account. It has the benefits of cloudflare SSL, with no hit limit (depending on where you host them) and the freedom to choose where to host the site.
+
+##### Main and rest MOFH
+LOGGED must be installed **on all sites**. Assuming you have 3 website: Main, Site A, Site B. Site A and Site B is a MOFH website.  
+Install Project LOGGED on all the sites.  
+Then ensure:
+* The `enable_domain_selector` is enabled
+* `domain_selection` is filled apropriately
+* `accept_request_from_other_logged` is set to true on Site A and Site B
+* `accept_request_from_other_logged` is set to false on Main
+* Credentials are configured properly on all sites.
+
+##### All MOFH
+LOGGED must be installed **on all sites**
+Assuming you have 3 website: Site A, Site B, and Site C. Where all of them is a MOFH website.
+Install Project LOGGED on all the sites. 
+Then ensure:
+* The `enable_domain_selector` is enabled
+* `domain_selection` is filled apropriately
+* `accept_request_from_other_logged` is set to true on all sites
+* Credentials are configured properly on all sites.
+
+**Note**: The All MOFH can be a bit tricky.
