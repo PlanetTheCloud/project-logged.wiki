@@ -1,5 +1,3 @@
-# Setup Instruction v1.8
-
 ## Requirements
 * PHP Version 7.2+  
 
@@ -74,3 +72,50 @@ Then ensure:
 **Note**: The All MOFH can be a bit tricky.
 
 ## Credentials
+This section will describe how the credentials system work in LOGGED 1.8.
+
+**IMPORTANT NOTE: Please generate the key and ID using a strong password generator without symbol. Ensure that it is at least 16 characters long to prevent brute-force attacks.**
+
+LOGGED can send the request to another installation of LOGGED but it is up to the receiving LOGGED to accept or reject the signup request. 
+
+From now on, the LOGGED that initiated the request will be referred as "Sender" and the LOGGED that received the request as "Receiver".
+
+LOGGED will only accept the request if the receiver end has set `sys.accept_request_from_other_logged` to `true` and if the credentials provided is correct.
+
+The Sender must set their credentials inside `target.credentials.php` located under `sys-auth/app`. It should looks something like this:
+```php
+return [
+    'hosting1.com' => [
+        'identifier' => 'YOUR_ID_HERE',
+        'key' => 'YOUR_KEY_HERE',
+        'protocol' => 'https'
+    ],
+    'hosting2.com' => [
+        'identifier' => 'YOUR_ID_HERE',
+        'key' => 'YOUR_KEY_HERE',
+        'protocol' => 'https'
+    ]
+];
+```
+
+* Where `hosting1.com` and `hosting2.com` is the target domain. Replace this with the domain you have available for signup.
+* The `identifier` key is used to identify the sender. This must be unique! Only one sender may have this unless you have a shared key.
+* The `key` key is like a password. This can be generated using a password generator. 
+* The `protocol` key specifies the protocol to use when sending the request. Possible values are `http` and `https`.
+
+Once the sender's end has been configured, it is time to configure the receiving end.
+
+The receiving end credentials file is `api.credential.php` located under `sys-auth/app`. It should look something like this:
+```php
+return [
+    'YOUR_ID_HERE' => [
+        'domain' => 'DOMAIN_HERE',
+        'key' => 'YOUR_KEY_HERE',
+    ]
+];
+```
+* Where `YOUR_ID_HERE` is the `identifier` you've placed on the sender's end.
+* The `domain` key is used to idenfity the sender's domain.
+* The `key` key is used to authenticate the request and must match the one placed in the sender's end.
+
+Once both LOGGED has been configured, you should be good to go.
