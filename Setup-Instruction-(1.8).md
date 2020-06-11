@@ -10,6 +10,7 @@
 1. Download the project source and extract it to the root directory of the site domain.  
 2. Edit the config file (`sys-auth/app/config.php`). See #configuration.  
 3. If you chose to enable domain selection, see #multisite.
+4. If you have existing `.htaccess` file, copy the contents of LOGGED's `.htaccess` and paste them above yours.
 
 ## Configuration
 The new configuration file has groups of settings. This will be in bold.  
