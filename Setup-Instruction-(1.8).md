@@ -116,7 +116,13 @@ return [
 ];
 ```
 * Where `YOUR_ID_HERE` is the `identifier` you've placed on the sender's end.
-* The `domain` key is used to idenfity the sender's domain.
+* The `domain` key is used to identify the sender's domain.
 * The `key` key is used to authenticate the request and must match the one placed in the sender's end.
 
 Once both LOGGED has been configured, you should be good to go.
+
+## Screenshots
+![Login Page](https://i.ibb.co/C7y1cV1/image.png)
+![Signup with Selector](https://i.ibb.co/9brLqMg/image.png)
+![Signup with Selector: Showcase Validator](https://i.ibb.co/RPL2LyS/image.png)
+![Signup: Creating Account](https://i.ibb.co/F5XfZWk/image.png)
