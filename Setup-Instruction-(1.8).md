@@ -23,7 +23,7 @@ The new configuration file has groups of settings. This will be in bold.
 * `enable_signup_form`: bool, enables/disables the signup form.  
 * `enable_domain_selector`: bool, enables/disables the domain selection during signup.  
 * `domain_selection`: array, list of domains to choose from when signing up.  
-* `accept_request_from_other_logged`: bool, if set to true, signup request from other LOGGED installation will be rejected.  
+* `accept_request_from_other_logged`: bool, if set to false, signup request from other LOGGED installation will be rejected.  
 * **feature**
 	* `remember_username`: bool, enables/disables login page remember username feature.
 	* `language_selector`: bool, enables/disables login page language selector feature.
