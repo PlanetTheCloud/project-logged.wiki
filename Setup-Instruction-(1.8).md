@@ -18,7 +18,7 @@ The new configuration file has groups of settings. This will be in bold.
 **sys**
 * `debug_mode`: bool, shows error message intended for troubleshooting.  
 * `color_scheme`: string, defines the color for elements like buttons.  
-* `cpanel_url`: string, defines the control panel URL for login.  
+* `cpanel_url`: string, defines the control panel URL for login. **WITHOUT THE `cpanel`**. Example: cpanel URL is `cpanel.rf.gd`, enter `rf.gd` only.  
 * `enable_login_form`: bool, enables/disables the login form.  
 * `enable_signup_form`: bool, enables/disables the signup form.  
 * `enable_domain_selector`: bool, enables/disables the domain selection during signup.  
