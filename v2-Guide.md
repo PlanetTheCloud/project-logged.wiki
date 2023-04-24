@@ -1,5 +1,9 @@
 # Introduction
 
+# Installation & Requirements
+
+# Setting Up
+
 # Config
 Configuration files are located under `sys-auth/config` and serve as the only file needed to be edited for normal installation. Below are the details for each config file.
 ## System 
@@ -23,3 +27,6 @@ List of Top Level Domains to blacklist.
 Your default plan name (you can find this in your Admin Panel).
 * `features`: array  
 Enables/disables specific optional features.
+
+# Security 
+
