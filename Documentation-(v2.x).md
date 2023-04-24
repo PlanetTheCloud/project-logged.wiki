@@ -13,6 +13,8 @@ Development Mode adds more context information to the response and could expose 
 Denies entry to the site without the correct key supplied.
 * `maintenance_key`: bool  
 The key to enter the site while under maintenance. Append the key to the GET parameter (ex. example.com?KEY_HERE).
+* `lockdown_mode`: bool  
+Disables all API access. Meant to be used during an attack. Logins will still work, but all state-changing operations are blocked.  
 * `language`: string  
 A 2-letter language identifier. See #translation.
 * `use_https`: bool  
