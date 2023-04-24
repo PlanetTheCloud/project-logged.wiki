@@ -30,3 +30,7 @@ Enables/disables specific optional features.
 
 # Security 
 
+# Error Codes
+Here are the list of error codes that could be shown to the user:
+* `HA010`: MOFH Configuration error  
+This error occurs when MOFH is unable to create an account due to an incorrect cPanel url or incorrect domain extension (See #domain_selection).
