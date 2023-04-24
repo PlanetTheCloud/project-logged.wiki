@@ -1,8 +1,8 @@
-# Project LOGGED v2.x
+# Introduction
 
-## Config
-Configuration files are located under `sys-auth/config` and serve as the only file needed to be edited for normal installation. Below are the details for each config files.
-### System 
+# Config
+Configuration files are located under `sys-auth/config` and serve as the only file needed to be edited for normal installation. Below are the details for each config file.
+## System 
 * `development_mode`: bool  
 Development Mode adds more context information to the response and could expose sensitive or critical information.
 * `maintenance_mode`: bool  
