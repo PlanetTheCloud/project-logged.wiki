@@ -1,5 +1,8 @@
 # Introduction
 
+# Important Changes
+* Terms of Service and Privacy Policy page have been moved from `/auth/read/<page>` to `/auth/<page>`.
+
 # Installation & Requirements
 
 # Setting Up
