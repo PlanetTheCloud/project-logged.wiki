@@ -121,3 +121,4 @@ Security is LOGGED's number one priority. If you have any valid concerns about s
 ![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/6a0df4d7-e263-439a-a60d-f057f86f6bda)
 ![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/9d576883-c1c1-4826-a5b0-48a3d7c3d910)
 ![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/5f09b540-b10d-46cb-aa72-258c24e53788)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/0294aa77-38cf-4fb9-a2a1-08386aefced8)
