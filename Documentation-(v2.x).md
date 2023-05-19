@@ -113,3 +113,11 @@ This shows up in Terms and Condition or Privacy Policy Page.
 
 # Security 
 Security is LOGGED's number one priority. If you have any valid concerns about security, please open an issue.
+
+# Screenshots
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/83e20d94-c7d1-4db5-ac41-b1ef295c70d3)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/13cda6b0-8fb9-4834-91ed-8deac3c1e84c)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/cef20414-a62a-4ee7-ae30-c9b48ad1eb53)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/6a0df4d7-e263-439a-a60d-f057f86f6bda)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/9d576883-c1c1-4826-a5b0-48a3d7c3d910)
+![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/5f09b540-b10d-46cb-aa72-258c24e53788)
