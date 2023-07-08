@@ -12,6 +12,7 @@ Here are the list of changes that may affect interactions outside Project LOGGED
 # Requirements
 * PHP version 7.4 or later (PHP version 8.0+ is recommended).
 * Apache or NGINX with .htaccess parser.
+* For NGINX, see [NGINX section](#nginx)
 
 # Installation
 1. Download the [latest release](https://github.com/PlanetTheCloud/project-logged/releases).
@@ -113,6 +114,9 @@ This shows up in Terms and Condition or Privacy Policy Page.
 
 # Security 
 Security is LOGGED's number one priority. If you have any valid concerns about security, please open an issue.
+
+# NGiNX
+To use LOGGED on NGiNX servers, please read [this comment](https://github.com/PlanetTheCloud/project-logged/issues/24#issuecomment-1529035805).
 
 # Screenshots
 ![image](https://github.com/PlanetTheCloud/project-logged/assets/35788716/83e20d94-c7d1-4db5-ac41-b1ef295c70d3)
