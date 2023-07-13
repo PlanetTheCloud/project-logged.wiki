@@ -1,6 +1,9 @@
 # Introduction
 Project LOGGED is the simplest setup-and-forget login and signup (authentication) template for your MOFH website. Easy to install and configure, robust security, and little to none maintenance needed. This version, v2.x, also brings a lot of improvements to the existing multi site system, added custom domain feature, and also translation support and custom captcha (soon).  
 
+# LOGGED v2.1.x Notice:
+To upgrade to version v2.1.x, please refer to https://github.com/PlanetTheCloud/project-logged/wiki/Upgrade-Guide-(v2.1)
+
 # Important Changes
 Here are the list of changes that may affect interactions outside Project LOGGED:
 * Terms of Service and Privacy Policy page have been moved from `/auth/read/<page>` to `/auth/<page>`.
