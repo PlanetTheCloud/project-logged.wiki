@@ -14,8 +14,8 @@ Version 2.5 brings several enhancements and corrections, as well as a significan
 * Deprecated features: Custom domain support, easier multi-site system (introduced in v2.1)
 
 # Important Changes
-Here are the list of changes that may affect interactions outside Project LOGGED:
-
+Here are the key changes that may affect interactions with Project LOGGED:
+* *Stub Mode*: With stub mode enabled, pages will only render if they are whitelisted. Because LOGGED itself doesn't rely on persistent data, this approach should work in most cases. If you have custom implementations, please create an Issue on GitHub for assistance.  
 
 # Requirements
 * PHP 8.0+ (PHP 8.2 recommended)  
