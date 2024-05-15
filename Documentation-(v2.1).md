@@ -1,5 +1,5 @@
 # Introduction
-Project LOGGED is the simplest setup-and-forget login and signup (authentication) template for your MOFH website. Easy to install and configure, robust security, and little to none maintenance needed. This version, v2.x, also brings a lot of improvements to the existing multi site system, added custom domain feature, and also translation support and custom captcha (soon).  
+Project LOGGED is the simplest setup-and-forget login and signup (authentication) template for your MOFH website. Easy to install and configure, robust security, and little to none maintenance needed. This version, v2.1, also brings a lot of improvements to the existing multi site system, added custom domain feature, and also translation support and custom captcha (soon).  
 
 # LOGGED v2.1.x Notice:
 To upgrade to version v2.1.x, please refer to https://github.com/PlanetTheCloud/project-logged/wiki/Upgrade-Guide-(v2.1)
@@ -41,7 +41,7 @@ The error and maintenace page can be found at `/sys-auth/pages`, their file name
 The terms of service and privacy policy page can be found at `/sys-auth/pages/components`, their file names are `contents.tos.php` and `contents.privacy.php` respectively.
 
 # Structure
-v2.x introduces a new structure that separates the view from logic. It closely resembles the MVC model and should be treated as such. If you wish to add a new page, you will need to add it as **routes** in the `/sys-auth/app/routes` folder. The route name will be based on the file name. For example if you add `hello.php`, then it will be accessible from `hosting.com/auth/hello`. If you require LOGGED's processing and security features, add the following code. See the other files in the routes folder to get an idea of how it works.
+v2.1 introduces a new structure that separates the view from logic. It closely resembles the MVC model and should be treated as such. If you wish to add a new page, you will need to add it as **routes** in the `/sys-auth/app/routes` folder. The route name will be based on the file name. For example if you add `hello.php`, then it will be accessible from `hosting.com/auth/hello`. If you require LOGGED's processing and security features, add the following code. See the other files in the routes folder to get an idea of how it works.
 ```php
 # Load all the required files and functionalities
 require __DIR__ . '/../app/bootstrap.php';
