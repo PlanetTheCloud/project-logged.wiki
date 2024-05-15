@@ -15,3 +15,9 @@ Version 2.5 brings several enhancements and corrections, as well as a significan
 
 # Important Changes
 Here are the list of changes that may affect interactions outside Project LOGGED:
+
+
+# Requirements
+* PHP 8.0+ (PHP 8.2 recommended)  
+* Apache or NGINX with .htaccess parser (MOFH host have this by default)  
+For NGINX, see NGINX section.
